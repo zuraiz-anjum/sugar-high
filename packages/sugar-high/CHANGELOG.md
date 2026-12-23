@@ -1,5 +1,16 @@
 # sugar-high
 
+## 2.8.2
+
+### Patch Changes
+
+- 9e4a377: Highlight hyphenated YAML keys such as `runs-on` as a single property.
+- 176ca32: Recognize regex literals after `return` and `export default` in JavaScript and TypeScript so quotes in the pattern no longer break highlighting on later lines.
+- 3b972aa: Speed up highlighting in C-like languages, JSON, PHP, HCL, SQL, CSS, Zig, PowerShell, and Lua by checking comment delimiters without concatenating characters.
+- 264664d: Keep `$#` and `${#name}` from starting comments in shell scripts.
+- f9cc121: Highlight the first declaration after a nested rule in CSS and SCSS.
+- 8d93299: Fix TypeScript errors when passing the JavaScript and HTML presets to `parse` and pass each comment's start offset to `onCommentEnd` in the JavaScript tokenizer.
+
 ## 2.8.1
 
 ### Patch Changes
